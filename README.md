@@ -88,19 +88,21 @@ The following visualizations were created using Matplotlib and Seaborn.
 
 ### 1. Number of Vehicles by Body Style
 
-A count plot showing the distribution of vehicles across different body styles.
+<img width="695" height="521" alt="download" src="https://github.com/user-attachments/assets/f9367e78-2066-446c-93c4-0ead0a677e7b" />
 
 ### 2. Average Normalized Losses by Body Style
 
-A bar plot comparing the average normalized losses across different body styles.
+<img width="695" height="521" alt="download" src="https://github.com/user-attachments/assets/e9109b28-f85b-4fe6-af56-aa5a108618ab" />
 
 ### 3. Vehicle Distribution by Engine Location
 
-A count plot comparing the number of front-engine and rear-engine vehicles.
+<img width="540" height="470" alt="download" src="https://github.com/user-attachments/assets/d527ffdd-452a-4d1e-9c44-d1a4a0e1484e" />
+
 
 ### 4. Risk Rating Distribution by Body Style
 
-A box plot showing the distribution and variation of `symboling` values across different body styles.
+<img width="689" height="521" alt="download" src="https://github.com/user-attachments/assets/37cac26d-1b77-42eb-abe4-b0299b809760" />
+
 
 ## 🔍 Key Insights
 
